@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:'Fredoka',sans-serif;background:#f4f2ee;color:#4a3b2c;}
+nav{background:#6b4f3b;padding:15px;text-align:center;}
+nav a{color:white;margin:0 18px;text-decoration:none;}
+
+header{position:relative;height:400px;}
+header img{width:100%;height:100%;object-fit:cover;filter:brightness(70%);}
+header::after{content:"";position:absolute;width:100%;height:100%;background:rgba(107,79,59,0.3);}
+header h1{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;font-size:55px;}
+
+.main{padding:40px;text-align:center;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+max-width:1000px;
+margin:auto;
+}
+
+.grid img{
+width:100%;
+border-radius:12px;
+}
+
+footer{background:#6b4f3b;color:white;text-align:center;padding:15px;}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="care.html">Care</a>
+<a href="gallery.html">Gallery</a>
+<a href="funfacts.html">Fun Facts</a>
+</nav>
+
+<header>
+<img src="banner.jpg">
+<h1>Gallery</h1>
+</header>
+
+<div class="main">
+<div class="grid">
+<img src="black.jpg">
+<img src="brown.jpg">
+<img src="white.jpg">
+<img src="longhair.jpg">
+<img src="red.jpg">
+<img src="happy.jpeg">
+</div>
+</div>
+
+<footer>© 2026 Havanese Dogs</footer>
+
+</body>
+</html>
